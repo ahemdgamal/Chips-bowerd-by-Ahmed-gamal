@@ -1,0 +1,142 @@
+.logo{
+   width:300px;
+   margin-right: 500px; 
+   margin-top: -300px;
+}
+body{
+    margin:-7px;
+    margin-left:20px;
+    margin-right:-50px;
+    text-align: right; 
+    background-image : url(logo.jpg) ;
+} 
+.consol{
+    aria-hidden:outo; 
+    marign-right: 10px; 
+    width :100%;
+    border : 5px sold red; 
+    display :flex;
+    overflow-x :auto;  
+    gap :1em; 
+}
+.consol::-webkit-scroller{
+    display :none;
+}
+.groub{
+    display :flex;
+    align-items:center;
+    justify-content :center;
+    gab :1em;
+    animation :spin 10s infinite linear;
+}
+.card{
+    flex: 0 0 5em;
+    height :15pm;
+    padding : 1pm;
+    background : cornflowrblue;
+    font-size : 3rem;
+    border-radius :0.2em;
+    text-align : centre ;
+    align-content : center ;
+    mix-blend-mode: multiply;
+    background: transparent;
+    filter: brightness(1.05);
+
+}
+@keyframes spin {
+   from {translate:0;}
+   to {translate:-100%;}
+}
+.shps {
+    width: 100%;
+    height: 100%;
+    object-fit: contain ;
+    mix-blend-mode: multiply;
+    filter: brightness(1.05);
+} 
+#amazon{
+    width :100px;
+    margin-right :220px;
+    marign-top :-170px;
+}
+#crf{
+    width :100px;
+    marign-right :220px;
+    marign-top ;-170px;
+}
+.social-icon {
+    width :800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-top: auto;
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+}
+
+.social-icon img.card2 {
+    width: 40px;
+    height: 40px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.social-icon img.card2:hover {
+    transform: translateY(-5px);
+    opacity: 0.8;
+} 
+.video{
+    width:100%;
+}
+.intro{
+    width:750px;
+    text-align:right; 
+    margin-top:100px;
+    
+}
+.consol {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.groub {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.card {
+    min-width: 100%;
+    opacity: 0.3;
+    transition: opacity 0.3s ease;
+}
+
+.card[aria-hidden="false"] {
+    opacity: 1;
+}
+.card[aria-hidden="true"] {
+    display: none;
+}
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 24px;
+    z-index: 10;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover {
+    background: rgba(0,0,0,0.9);
+}   
